@@ -247,7 +247,7 @@
                 <div class="w-meta"><small>Tickets</small><strong>Rs. 3,750 Solo &middot; Rs. 6,500 Duo</strong></div>
               </div>
               <p style="font-size:0.82rem;color:var(--ink-cocoa);margin-bottom:20px;"><strong>Includes:</strong> ${DATA.brand.workshop.perks}.<br/><span style="color:var(--ink-muted);font-size:0.76rem;">Note: flyer artwork above shows the earlier Dec date; website displays the confirmed rescheduled 07 Feb 2027 date.</span></p>
-              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <div class="workshop-btn-row">
                 <a href="https://wa.me/923072858569?text=Hi%20Erah%20Candle!%20I%20want%20to%20book%20a%20seat%20for%20the%20Tulip%20Candle%20Bouquet%20Workshop%20on%207%20Feb%202027." target="_blank" rel="noopener" class="btn btn-whatsapp">Book on WhatsApp</a>
                 <a href="${DATA.brand.workshop.ticketUrl}" target="_blank" rel="noopener" class="btn btn-outline">Ticketwala Listing</a>
               </div>
@@ -392,10 +392,6 @@
 
     return `
       <div class="container">
-        <div class="breadcrumbs">
-          <a href="#/">Home</a> / <a href="#/shop">Shop</a> / <a href="#/shop?cat=${p.category}">${(DATA.categories.find(c=>c.id===p.category)||{}).label || 'Candles'}</a> / <span>${p.title}</span>
-        </div>
-
         <div class="pdp-grid">
           <div class="pdp-gallery">
             <div class="pdp-main-img">
@@ -599,11 +595,55 @@
                 <div class="w-meta"><small>Pricing</small><strong>Rs. 3,750 Solo / Rs. 6,500 Duo</strong></div>
               </div>
               <p style="font-size:0.86rem;color:var(--ink-cocoa);margin-bottom:20px;"><strong>Refreshments included:</strong> ${w.perks}.</p>
-              <div style="display:flex;gap:12px;flex-wrap:wrap;">
-                <a href="https://wa.me/923072858569?text=Hi%20Erah%20Candle!%20I%20would%20like%20to%20reserve%20a%20seat%20for%20the%20Tulip%20Candle%20Bouquet%20Workshop%20on%207%20Feb%202027." target="_blank" rel="noopener" class="btn btn-whatsapp">Reserve via WhatsApp</a>
-                <a href="${w.ticketUrl}" target="_blank" rel="noopener" class="btn btn-outline">View on Ticketwala</a>
+              <div class="workshop-btn-row">
+                <a href="https://wa.me/923072858569?text=Hi%20Erah%20Candle!%20I%20would%20like%20to%20reserve%20a%20seat%20for%20the%20Tulip%20Candle%20Bouquet%20Workshop%20on%207%20Feb%202027." target="_blank" rel="noopener" class="btn btn-whatsapp">Book on WhatsApp</a>
+                <a href="${w.ticketUrl}" target="_blank" rel="noopener" class="btn btn-outline">Ticketwala Listing</a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderPolicies() {
+    return `
+      <section class="shop-hero">
+        <div class="container" style="max-width:780px;">
+          <span class="eyebrow">Shipping &amp; Care</span>
+          <h1 class="h2">Delivery &amp; Policies</h1>
+          <p class="lead" style="margin-top:8px;">Everything you need to know about how your hand-poured Erah Candle order is packed, shipped, and looked after.</p>
+        </div>
+      </section>
+      <section class="section section-tight">
+        <div class="container" style="max-width:820px;display:grid;gap:20px;">
+          <div style="background:#fff;border:1px solid var(--border-soft);border-radius:var(--radius-md);padding:26px;">
+            <h3 class="h3" style="margin-bottom:8px;">Free Delivery* Across Pakistan</h3>
+            <p style="font-size:0.94rem;color:var(--ink-cocoa);">We offer complimentary standard shipping on qualifying orders of <strong>Rs. 4,500 or above*</strong> across Pakistan. Standard delivery charges apply on smaller orders and are shown clearly before you confirm your order.</p>
+            <p style="font-size:0.8rem;color:var(--ink-muted);margin-top:8px;">*Placeholder threshold — confirm final free-delivery terms with Sarah before launch.</p>
+          </div>
+          <div style="background:#fff;border:1px solid var(--border-soft);border-radius:var(--radius-md);padding:26px;">
+            <h3 class="h3" style="margin-bottom:8px;">Dispatch &amp; Delivery Timelines</h3>
+            <ul style="padding-left:18px;font-size:0.94rem;color:var(--ink-cocoa);display:flex;flex-direction:column;gap:6px;">
+              <li><strong>Karachi Express:</strong> 1–2 working days after dispatch.</li>
+              <li><strong>Nationwide Pakistan:</strong> 3–5 working days via courier.</li>
+              <li><strong>Custom &amp; Bulk Event Orders:</strong> Please book 10–14 days before your event date.</li>
+            </ul>
+          </div>
+          <div style="background:#fff;border:1px solid var(--border-soft);border-radius:var(--radius-md);padding:26px;">
+            <h3 class="h3" style="margin-bottom:8px;">Payment Methods</h3>
+            <p style="font-size:0.94rem;color:var(--ink-cocoa);">We accept <strong>Cash on Delivery (COD)</strong> nationwide, as well as direct <strong>Bank Transfer / JazzCash / EasyPaisa</strong>. Bulk event orders may require a small advance to confirm your batch.</p>
+          </div>
+          <div style="background:#fff;border:1px solid var(--border-soft);border-radius:var(--radius-md);padding:26px;">
+            <h3 class="h3" style="margin-bottom:8px;">Damaged Items &amp; Exchanges</h3>
+            <p style="font-size:0.94rem;color:var(--ink-cocoa);">Every candle is carefully cushioned and wrapped by hand before leaving our studio. If your order ever arrives damaged during transit, please share a quick unboxing photo/video on WhatsApp (<strong>+92 307 2858569</strong>) within 24 hours of delivery and we will make it right.</p>
+          </div>
+          <div style="background:var(--bg-blush);border:1px solid #EACFC8;border-radius:var(--radius-md);padding:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+            <div>
+              <strong style="font-family:var(--font-display);font-size:1.35rem;display:block;">Have a quick question about delivery?</strong>
+              <span style="font-size:0.86rem;color:var(--ink-cocoa);">Message us directly and we'll be happy to help.</span>
+            </div>
+            <a href="https://wa.me/923072858569" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat on WhatsApp</a>
           </div>
         </div>
       </section>
@@ -982,6 +1022,8 @@
     } else if (path === '/bulk') {
       document.querySelector('[data-nav="bulk"]')?.classList.add('active');
       app.innerHTML = renderBulk();
+    } else if (path === '/policies') {
+      app.innerHTML = renderPolicies();
     } else {
       app.innerHTML = renderHome();
     }
@@ -999,8 +1041,18 @@
 
   const mDrawer = document.getElementById('mobileNavDrawer');
   const mBackdrop = document.getElementById('mobileNavBackdrop');
-  const closeMobile = () => { mDrawer.style.left = '-320px'; mBackdrop.classList.remove('open'); };
-  document.getElementById('mobileMenuBtn').addEventListener('click', () => { mDrawer.style.left = '0'; mBackdrop.classList.add('open'); });
+  const closeMobile = () => {
+    mDrawer.classList.remove('open');
+    mDrawer.style.left = '-320px';
+    mDrawer.style.visibility = 'hidden';
+    mBackdrop.classList.remove('open');
+  };
+  document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+    mDrawer.classList.add('open');
+    mDrawer.style.visibility = 'visible';
+    mDrawer.style.left = '0';
+    mBackdrop.classList.add('open');
+  });
   document.getElementById('closeMobileNav').addEventListener('click', closeMobile);
   mBackdrop.addEventListener('click', closeMobile);
   document.querySelectorAll('.m-nav-link').forEach(a => a.addEventListener('click', closeMobile));
