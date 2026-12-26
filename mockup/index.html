@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erah Candle — Where Warmth and Light Meet</title>
+  <meta name="description" content="Handpoured candles, thoughtfully crafted to bring calm, comfort and a touch of beauty to your space." />
+  <link rel="icon" type="image/png" href="../images/erah-wordmark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="top-bar">
+    <span>HANDPOURED CANDLES</span>
+    <span class="dot">&bull;</span>
+    <span>HANDMADE VESSELS</span>
+    <span class="dot">&bull;</span>
+    <span>THOUGHTFUL GIFTS</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top" class="active">Home</a>
+        <a href="#categories">Shop</a>
+        <a href="#story">Our Story</a>
+        <a href="#workshops">Workshops</a>
+      </nav>
+
+      <!-- Crisp Vector Candle + Erah Script Logo (no blotch!) -->
+      <a href="#top" class="logo-lockup" aria-label="Erah Candle">
+        <svg class="logo-candle-svg" viewBox="0 0 120 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Sparkles -->
+          <path d="M22 21l2.2 5.2L29.5 28l-5.3 1.8L22 35l-2.2-5.2L14.5 28l5.3-1.8L22 21z" stroke="#8E5B35" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M33 13l1.3 3.2L37.5 17.5l-3.2 1.3L33 22l-1.3-3.2L28.5 17.5l3.2-1.3L33 13z" stroke="#8E5B35" stroke-width="1.4" stroke-linejoin="round"/>
+          <!-- Flame -->
+          <path d="M60 4c3 7 8 10.5 8 16.5a8 8 0 1 1-16 0C52 14.5 57 11 60 4z" fill="#F2C85B" stroke="#7E522D" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="60" y1="24" x2="60" y2="33" stroke="#7E522D" stroke-width="2" stroke-linecap="round"/>
+          <!-- Vessel layers -->
+          <ellipse cx="60" cy="36" rx="22" ry="6.5" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
+          <path d="M38 36v8c0 5 10 9 22 9s22-4 22-9v-8" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
+          <path d="M32 45c-4 3-6 7-6 11 0 9 15.2 15 34 15s34-6 34-15c0-4-2-8-6-11" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
+        </svg>
+        <span class="logo-script">Erah</span>
+        <span class="logo-tag">Where warmth and light meet</span>
+      </a>
+
+      <div class="header-icons">
+        <button class="h-icon" id="searchToggle" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+        <button class="h-icon" id="accountBtn" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.4-4 4.1-6 7.5-6s6.1 2 7.5 6"/></svg>
+        </button>
+        <button class="h-icon bag-icon" id="bagBtn" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="bag-dot" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="overlay" id="navOverlay"></div>
+  <aside class="side-nav" id="sideNav">
+    <div class="side-head">
+      <span class="logo-script" style="font-size:2.2rem;">Erah</span>
+      <button class="close-btn" id="closeNav">&times;</button>
+    </div>
+    <a href="#top" class="sn-link">Home</a>
+    <a href="#categories" class="sn-link">Shop</a>
+    <a href="#bestsellers" class="sn-link">Bestsellers</a>
+    <a href="#story" class="sn-link">Our Story</a>
+    <a href="#workshops" class="sn-link">Workshops</a>
+    <a href="#newsletter" class="sn-link">Stay in the Loop</a>
+  </aside>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner" id="top">
+    <div class="hero-bg-wrap">
+      <img src="../images/prod-ribbed-pillars.jpg" alt="Handpoured Erah candles glowing softly" class="hero-img" />
+      <div class="hero-fade"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-eyebrow">ERAH CANDLE</span>
+        <h1>Where Warmth<br/>and Light Meet</h1>
+        <p>Handpoured candles, thoughtfully crafted to bring calm, comfort and a touch of beauty to your space.</p>
+        <a href="#bestsellers" class="cta-btn">SHOP NOW &nbsp;&rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Column Feature Strip -->
+  <section class="features-bar">
+    <div class="container features-grid">
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span>Premium Fragrances</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.6L12 20l-7.5-7.4a5 5 0 0 1 7.1-7.1l.4.4.4-.4a5 5 0 0 1 7.1 7.1z"/></svg>
+        <span>Handmade with Care</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 1 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 1 1 0 5"/></svg>
+        <span>Perfect for Gifting</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 15l2 2 4-4"/></svg>
+        <span>Candle Workshops</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category -->
+  <section class="cat-section" id="categories">
+    <div class="container">
+      <div class="ruled-heading">
+        <h2>Shop by Category</h2>
+      </div>
+      <div class="cat-grid">
+        <a href="#bestsellers" class="cat-item">
+          <div class="cat-thumb"><img src="../images/ig_21.jpg" alt="Vessel Candles" /></div>
+          <h3>Vessel Candles</h3>
+        </a>
+        <a href="#bestsellers" class="cat-item">
+          <div class="cat-thumb"><img src="../images/ig_35.jpg" alt="Decor Candles" /></div>
+          <h3>Decor Candles</h3>
+        </a>
+        <a href="#workshops" class="cat-item">
+          <div class="cat-thumb"><img src="../images/ig_17.jpg" alt="Candle Bouquets" /></div>
+          <h3>Candle Bouquets</h3>
+        </a>
+        <a href="#bestsellers" class="cat-item">
+          <div class="cat-thumb"><img src="../images/ig_29.jpg" alt="Gift Sets" /></div>
+          <h3>Gift Sets</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story Split Banner -->
+  <section class="story-band" id="story">
+    <div class="container story-grid">
+      <div class="story-photo">
+        <img src="../images/ig_51.jpg" alt="Lit floating daisy candle" />
+      </div>
+      <div class="story-copy">
+        <h2>Our Story</h2>
+        <p>Erah is a candle brand that celebrates the simple joys of life — the comfort of a warm space, the beauty of handmade things, and the calm that a soft light brings.</p>
+        <a href="../#/story" class="text-link">LEARN MORE &nbsp;&rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Pours (Subtle Interactive Add-to-Bag Section) -->
+  <section class="shop-band" id="bestsellers">
+    <div class="container">
+      <div class="ruled-heading">
+        <h2>Signature Pours</h2>
+      </div>
+      <div class="prod-grid" id="prodGrid"></div>
+    </div>
+  </section>
+
+  <!-- Workshops Mini Band -->
+  <section class="story-band" id="workshops" style="background:#FBF5EE;border-top:1px solid #E9DDD0;">
+    <div class="container story-grid" style="grid-template-columns:1.05fr 0.95fr;">
+      <div class="story-copy">
+        <span class="hero-eyebrow" style="margin-bottom:8px;display:block;">KARACHI WORKSHOP</span>
+        <h2>Tulip Candle Bouquet</h2>
+        <p>Sunday, 07 February 2027 &middot; 4:00 PM &ndash; 6:00 PM<br/>Robustica Coffee, Bahadurabad, Karachi<br/>Rs. 3,750 Solo &middot; Rs. 6,500 Duo (includes drink + brownie)</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+          <a href="https://wa.me/923072858569?text=Hi%20Erah%20Candle!%20I%20want%20to%20book%20a%20seat%20for%20the%207%20Feb%202027%20Tulip%20Workshop." target="_blank" rel="noopener" class="cta-btn">BOOK ON WHATSAPP &rarr;</a>
+          <a href="https://ticketwala.pk/event/tulip-candle-bouquet-workshop-8748" target="_blank" rel="noopener" class="text-link" style="align-self:center;">TICKETWALA</a>
+        </div>
+      </div>
+      <div class="story-photo">
+        <img src="../images/ig_17.jpg" alt="Tulip Candle Bouquet Workshop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Stay in the Loop Newsletter -->
+  <section class="newsletter-band" id="newsletter">
+    <div class="container">
+      <h2>Stay in the Loop</h2>
+      <p>Be the first to know about new launches, workshops and special offers.</p>
+      <form class="nl-form" id="nlForm">
+        <input type="email" required placeholder="Enter your email" aria-label="Email address" />
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Minimal Soft Footer -->
+  <footer class="mini-footer">
+    <div class="container footer-row">
+      <span>&copy; 2024&ndash;2027 Erah Candle &middot; Karachi, Pakistan</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/erahcandle/" target="_blank" rel="noopener">@erahcandle</a>
+        <a href="https://wa.me/923072858569" target="_blank" rel="noopener">+92 307 2858569</a>
+        <a href="../#/policies">Delivery &amp; Policies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Cart Drawer -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="side-head">
+      <h3>Your Bag</h3>
+      <button class="close-btn" id="closeCart">&times;</button>
+    </div>
+    <div class="cart-list" id="cartList"></div>
+    <div class="cart-bottom" id="cartBottom"></div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const PRODUCTS = [
+      { id: 'iced-coffee', title: 'Iced Coffee Glass Candle', price: 1650, img: '../images/ig_22.jpg' },
+      { id: 'ribbed-pillar', title: 'Ribbed Pillar Candle Set', price: 2450, img: '../images/prod-ribbed-pillars.jpg' },
+      { id: 'mama-jar', title: 'MAMA Keepsake Jar', price: 1850, img: '../images/ig_21.jpg' },
+      { id: 'blush-box', title: 'Blush Rose & Bubble Box', price: 2150, img: '../images/ig_35.jpg' }
+    ];
+    let cart = [];
+    const money = n => 'Rs. ' + n.toLocaleString('en-PK');
+    const toast = msg => {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2200);
+    };
+
+    document.getElementById('prodGrid').innerHTML = PRODUCTS.map(p => `
+      <article class="prod-card">
+        <div class="prod-img"><img src="${p.img}" alt="${p.title}" /></div>
+        <h3>${p.title}</h3>
+        <div class="prod-foot">
+          <span>${money(p.price)}</span>
+          <button type="button" data-add="${p.id}">Add to Bag</button>
+        </div>
+      </article>
+    `).join('');
+
+    function renderCart() {
+      document.getElementById('bagCount').textContent = cart.reduce((s, x) => s + x.qty, 0);
+      const list = document.getElementById('cartList');
+      const bottom = document.getElementById('cartBottom');
+      if (!cart.length) {
+        list.innerHTML = '<p style="text-align:center;color:#7B6251;padding:48px 16px;">Your bag is empty.</p>';
+        bottom.innerHTML = '';
+        return;
+      }
+      const total = cart.reduce((s, x) => s + x.price * x.qty, 0);
+      list.innerHTML = cart.map((c, i) => `
+        <div class="cart-row">
+          <img src="${c.img}" alt="${c.title}" />
+          <div>
+            <strong>${c.title}</strong>
+            <div style="font-size:0.82rem;color:#7B6251;">${c.qty} &times; ${money(c.price)}</div>
+            <button type="button" class="rm-btn" data-rm="${i}">Remove</button>
+          </div>
+        </div>
+      `).join('');
+      const wa = encodeURIComponent('Hi Erah Candle! Order:\n' + cart.map(c => `- ${c.qty}x ${c.title} (${money(c.price * c.qty)})`).join('\n') + `\nTotal: ${money(total)}`);
+      bottom.innerHTML = `
+        <div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px;"><span>Subtotal</span><span>${money(total)}</span></div>
+        <a href="https://wa.me/923072858569?text=${wa}" target="_blank" rel="noopener" class="cta-btn" style="width:100%;justify-content:center;">ORDER ON WHATSAPP &rarr;</a>
+      `;
+      list.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => {
+        cart.splice(Number(b.dataset.rm), 1);
+        renderCart();
+      }));
+    }
+
+    document.querySelectorAll('[data-add]').forEach(btn => btn.addEventListener('click', () => {
+      const p = PRODUCTS.find(x => x.id === btn.dataset.add);
+      const ex = cart.find(x => x.id === p.id);
+      if (ex) ex.qty++; else cart.push({ ...p, qty: 1 });
+      renderCart();
+      toast(`Added ${p.title}`);
+      document.getElementById('cartPanel').classList.add('open');
+      document.getElementById('cartOverlay').classList.add('open');
+    }));
+
+    const closeCart = () => {
+      document.getElementById('cartPanel').classList.remove('open');
+      document.getElementById('cartOverlay').classList.remove('open');
+    };
+    document.getElementById('bagBtn').addEventListener('click', () => {
+      renderCart();
+      document.getElementById('cartPanel').classList.add('open');
+      document.getElementById('cartOverlay').classList.add('open');
+    });
+    document.getElementById('closeCart').addEventListener('click', closeCart);
+    document.getElementById('cartOverlay').addEventListener('click', closeCart);
+
+    const closeNav = () => {
+      document.getElementById('sideNav').classList.remove('open');
+      document.getElementById('navOverlay').classList.remove('open');
+    };
+    document.getElementById('burgerBtn').addEventListener('click', () => {
+      document.getElementById('sideNav').classList.add('open');
+      document.getElementById('navOverlay').classList.add('open');
+    });
+    document.getElementById('closeNav').addEventListener('click', closeNav);
+    document.getElementById('navOverlay').addEventListener('click', closeNav);
+    document.querySelectorAll('.sn-link').forEach(a => a.addEventListener('click', closeNav));
+
+    document.getElementById('nlForm').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      toast('Subscribed! Welcome to Erah Candle.');
+    });
+    document.getElementById('searchToggle').addEventListener('click', () => {
+      document.getElementById('bestsellers').scrollIntoView({ behavior: 'smooth' });
+    });
+    document.getElementById('accountBtn').addEventListener('click', () => {
+      toast('Customer accounts launch with WooCommerce!');
+    });
+  </script>
+</body>
+</html>
