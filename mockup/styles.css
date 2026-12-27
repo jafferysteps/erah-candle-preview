@@ -97,6 +97,7 @@ button { font-family: inherit; cursor: pointer; }
   line-height: 1;
 }
 .logo-candle-svg { width: 76px; height: 48px; margin-bottom: 0; display: block; }
+.logo-candle-img { height: 52px; width: auto; display: block; object-fit: contain; }
 .logo-script {
   font-family: var(--font-script);
   font-size: 2.35rem;
@@ -670,6 +671,7 @@ button { font-family: inherit; cursor: pointer; }
   .header-grid { position: relative; display: flex; justify-content: space-between; }
   .logo-lockup { position: absolute; left: 50%; transform: translateX(-50%); }
   .logo-candle-svg { width: 52px; height: 32px; }
+  .logo-candle-img { height: 40px; width: auto; }
   .logo-script { font-size: 1.9rem; }
   .logo-tag { font-size: 0.48rem; }
   .header-icons { gap: 12px; }
