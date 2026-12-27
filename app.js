@@ -160,10 +160,10 @@
         <div class="container">
           <div class="section-header">
             <div>
-              <span class="eyebrow">Most Loved by Karachi</span>
-              <h2 class="h2">Our signature pours</h2>
+              <span class="eyebrow">Featured Creation</span>
+              <h2 class="h2">Shop Tulip Candle Bouquet</h2>
             </div>
-            <a href="#/shop" class="btn btn-primary btn-sm">Browse All 14 Creations</a>
+            <a href="#/product/tulip-candle-bouquet" class="btn btn-primary btn-sm">View Product</a>
           </div>
           <div class="product-grid">
             ${bestsellers.map(renderProductCard).join('')}
@@ -515,6 +515,7 @@
 
       ${renderPerksStrip()}
 
+      ${related.length ? `
       <section class="section section-linen">
         <div class="container">
           <div class="section-header">
@@ -529,6 +530,7 @@
           </div>
         </div>
       </section>
+      ` : ''}
     `;
   }
 
