@@ -24,7 +24,7 @@
   <!-- Header -->
   <header class="site-header">
     <div class="container header-grid">
-      <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <button class="burger-btn" id="burgerBtn" aria-label="Open menu">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
 
@@ -35,22 +35,17 @@
         <a href="#workshops">Workshops</a>
       </nav>
 
-      <!-- Crisp Vector Candle + Erah Script Logo (no blotch!) -->
-      <a href="#top" class="logo-lockup" aria-label="Erah Candle">
-        <svg class="logo-candle-svg" viewBox="0 0 120 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <!-- Sparkles -->
-          <path d="M22 21l2.2 5.2L29.5 28l-5.3 1.8L22 35l-2.2-5.2L14.5 28l5.3-1.8L22 21z" stroke="#8E5B35" stroke-width="1.6" stroke-linejoin="round"/>
-          <path d="M33 13l1.3 3.2L37.5 17.5l-3.2 1.3L33 22l-1.3-3.2L28.5 17.5l3.2-1.3L33 13z" stroke="#8E5B35" stroke-width="1.4" stroke-linejoin="round"/>
-          <!-- Flame -->
+      <!-- ONLY Candle Logo (as requested) -->
+      <a href="#top" class="logo-lockup" aria-label="Erah Candle Home">
+        <svg class="logo-candle-svg" viewBox="0 0 120 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 21l2.2 5.2L29.5 28l-5.3 1.8L22 35l-2.2-5.2L14.5 28l5.3-1.8L22 21z" stroke="#8E5B35" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M33 13l1.3 3.2L37.5 17.5l-3.2 1.3L33 22l-1.3-3.2L28.5 17.5l3.2-1.3L33 13z" stroke="#8E5B35" stroke-width="1.5" stroke-linejoin="round"/>
           <path d="M60 4c3 7 8 10.5 8 16.5a8 8 0 1 1-16 0C52 14.5 57 11 60 4z" fill="#F2C85B" stroke="#7E522D" stroke-width="2" stroke-linejoin="round"/>
           <line x1="60" y1="24" x2="60" y2="33" stroke="#7E522D" stroke-width="2" stroke-linecap="round"/>
-          <!-- Vessel layers -->
           <ellipse cx="60" cy="36" rx="22" ry="6.5" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
           <path d="M38 36v8c0 5 10 9 22 9s22-4 22-9v-8" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
           <path d="M32 45c-4 3-6 7-6 11 0 9 15.2 15 34 15s34-6 34-15c0-4-2-8-6-11" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
         </svg>
-        <span class="logo-script">Erah</span>
-        <span class="logo-tag">Where warmth and light meet</span>
       </a>
 
       <div class="header-icons">
@@ -66,21 +61,100 @@
         </button>
       </div>
     </div>
+
+    <!-- Category Navigation Bar with Dropdowns (from Excel sheet) -->
+    <nav class="cat-nav" aria-label="Product categories">
+      <div class="container cat-nav-inner">
+        <div class="cat-nav-item has-dropdown">
+          <a href="../#/shop?cat=signature-jars" class="cat-nav-link">
+            Vessel Candles
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="cat-dropdown">
+            <a href="../#/shop?cat=signature-jars">Glass Jar Candle</a>
+            <a href="../#/shop?cat=signature-jars">Ceramic Jar Candle</a>
+            <a href="#terracotta">Terracotta Candles</a>
+            <a href="../#/shop?cat=signature-jars" class="dd-all">Shop All Vessel Candles &rarr;</a>
+          </div>
+        </div>
+
+        <div class="cat-nav-item has-dropdown">
+          <a href="../#/shop?cat=sculptural" class="cat-nav-link">
+            Decor Candles
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="cat-dropdown">
+            <a href="../#/shop?cat=sculptural">Floral Candle</a>
+            <a href="../#/shop?cat=favors">Kids Candle</a>
+            <a href="../#/shop?cat=sculptural">Pillar Candles</a>
+            <a href="../#/shop?cat=sculptural" class="dd-all">Shop All Decor Candles &rarr;</a>
+          </div>
+        </div>
+
+        <div class="cat-nav-item">
+          <a href="#workshops" class="cat-nav-link">Candle Bouquets</a>
+        </div>
+
+        <div class="cat-nav-item">
+          <a href="../#/shop?cat=gift-boxes" class="cat-nav-link">Gift Sets</a>
+        </div>
+
+        <div class="cat-nav-item">
+          <a href="../#/shop?cat=accessories" class="cat-nav-link">Homeware</a>
+        </div>
+      </div>
+    </nav>
   </header>
 
-  <!-- Mobile Nav -->
+  <!-- Mobile Side Nav Drawer (with Category Dropdown Accordions) -->
   <div class="overlay" id="navOverlay"></div>
   <aside class="side-nav" id="sideNav">
     <div class="side-head">
-      <span class="logo-script" style="font-size:2.2rem;">Erah</span>
+      <svg style="width:42px;height:28px;" viewBox="0 0 120 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 4c3 7 8 10.5 8 16.5a8 8 0 1 1-16 0C52 14.5 57 11 60 4z" fill="#F2C85B" stroke="#7E522D" stroke-width="2"/>
+        <ellipse cx="60" cy="36" rx="22" ry="6.5" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
+        <path d="M38 36v8c0 5 10 9 22 9s22-4 22-9v-8" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
+        <path d="M32 45c-4 3-6 7-6 11 0 9 15.2 15 34 15s34-6 34-15c0-4-2-8-6-11" fill="#FCF8F3" stroke="#7E522D" stroke-width="2"/>
+      </svg>
       <button class="close-btn" id="closeNav">&times;</button>
     </div>
-    <a href="#top" class="sn-link">Home</a>
-    <a href="#categories" class="sn-link">Shop</a>
-    <a href="#bestsellers" class="sn-link">Bestsellers</a>
-    <a href="#story" class="sn-link">Our Story</a>
-    <a href="#workshops" class="sn-link">Workshops</a>
-    <a href="#newsletter" class="sn-link">Stay in the Loop</a>
+    <div class="sn-scroll">
+      <a href="#top" class="sn-link">Home</a>
+
+      <div class="sn-acc">
+        <button type="button" class="sn-acc-btn">
+          <span>Vessel Candles</span>
+          <span class="sn-plus">+</span>
+        </button>
+        <div class="sn-acc-panel">
+          <a href="../#/shop?cat=signature-jars" class="sn-sub">Glass Jar Candle</a>
+          <a href="../#/shop?cat=signature-jars" class="sn-sub">Ceramic Jar Candle</a>
+          <a href="#terracotta" class="sn-sub">Terracotta Candles</a>
+          <a href="../#/shop?cat=signature-jars" class="sn-sub sn-all">Shop All Vessel Candles</a>
+        </div>
+      </div>
+
+      <div class="sn-acc">
+        <button type="button" class="sn-acc-btn">
+          <span>Decor Candles</span>
+          <span class="sn-plus">+</span>
+        </button>
+        <div class="sn-acc-panel">
+          <a href="../#/shop?cat=sculptural" class="sn-sub">Floral Candle</a>
+          <a href="../#/shop?cat=favors" class="sn-sub">Kids Candle</a>
+          <a href="../#/shop?cat=sculptural" class="sn-sub">Pillar Candles</a>
+          <a href="../#/shop?cat=sculptural" class="sn-sub sn-all">Shop All Decor Candles</a>
+        </div>
+      </div>
+
+      <a href="#workshops" class="sn-link">Candle Bouquets</a>
+      <a href="../#/shop?cat=gift-boxes" class="sn-link">Gift Sets</a>
+      <a href="../#/shop?cat=accessories" class="sn-link">Homeware</a>
+      <a href="#story" class="sn-link">Our Story</a>
+      <a href="#reviews" class="sn-link">Customer Reviews</a>
+      <a href="#workshops" class="sn-link">Workshops</a>
+      <a href="#socials" class="sn-link">Follow Us</a>
+    </div>
   </aside>
 
   <!-- Hero Banner -->
@@ -94,7 +168,7 @@
         <span class="hero-eyebrow">ERAH CANDLE</span>
         <h1>Where Warmth<br/>and Light Meet</h1>
         <p>Handpoured candles, thoughtfully crafted to bring calm, comfort and a touch of beauty to your space.</p>
-        <a href="#bestsellers" class="cta-btn">SHOP NOW &nbsp;&rarr;</a>
+        <a href="#categories" class="cta-btn">SHOP NOW &nbsp;&rarr;</a>
       </div>
     </div>
   </section>
@@ -121,26 +195,30 @@
     </div>
   </section>
 
-  <!-- Shop by Category -->
+  <!-- Shop by Category (includes Terracotta Candles!) -->
   <section class="cat-section" id="categories">
     <div class="container">
       <div class="ruled-heading">
         <h2>Shop by Category</h2>
       </div>
-      <div class="cat-grid">
-        <a href="#bestsellers" class="cat-item">
+      <div class="cat-grid cat-grid-5">
+        <a href="../#/shop?cat=signature-jars" class="cat-item">
           <div class="cat-thumb"><img src="../images/ig_21.jpg" alt="Vessel Candles" /></div>
           <h3>Vessel Candles</h3>
         </a>
-        <a href="#bestsellers" class="cat-item">
+        <a href="../#/shop?cat=sculptural" class="cat-item">
           <div class="cat-thumb"><img src="../images/ig_35.jpg" alt="Decor Candles" /></div>
           <h3>Decor Candles</h3>
+        </a>
+        <a href="#terracotta" class="cat-item">
+          <div class="cat-thumb"><img src="../images/ig_28.jpg" alt="Terracotta Candles" /></div>
+          <h3>Terracotta Candles</h3>
         </a>
         <a href="#workshops" class="cat-item">
           <div class="cat-thumb"><img src="../images/ig_17.jpg" alt="Candle Bouquets" /></div>
           <h3>Candle Bouquets</h3>
         </a>
-        <a href="#bestsellers" class="cat-item">
+        <a href="../#/shop?cat=gift-boxes" class="cat-item">
           <div class="cat-thumb"><img src="../images/ig_29.jpg" alt="Gift Sets" /></div>
           <h3>Gift Sets</h3>
         </a>
@@ -148,44 +226,107 @@
     </div>
   </section>
 
-  <!-- Our Story Split Banner -->
-  <section class="story-band" id="story">
+  <!-- Terracotta Candles Feature Band -->
+  <section class="story-band terracotta-band" id="terracotta">
     <div class="container story-grid">
       <div class="story-photo">
-        <img src="../images/ig_51.jpg" alt="Lit floating daisy candle" />
+        <img src="../images/ig_28.jpg" alt="Hand-painted Terracotta Series Candles" />
       </div>
+      <div class="story-copy">
+        <span class="hero-eyebrow" style="margin-bottom:8px;display:block;">ARTISAN SERIES</span>
+        <h2>Terracotta Candles</h2>
+        <p>Hand-painted clay vessels created for lovers of art and warmth. Each terracotta cup features one-of-a-kind botanical brushwork and lives on as a keepsake planter long after the candle burns down.</p>
+        <a href="../#/product/erah-art-jar-terracotta-series" class="text-link">EXPLORE TERRACOTTA &nbsp;&rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story Split Banner -->
+  <section class="story-band" id="story" style="background:#FCF8F3;">
+    <div class="container story-grid" style="grid-template-columns:1.05fr 0.95fr;">
       <div class="story-copy">
         <h2>Our Story</h2>
         <p>Erah is a candle brand that celebrates the simple joys of life — the comfort of a warm space, the beauty of handmade things, and the calm that a soft light brings.</p>
         <a href="../#/story" class="text-link">LEARN MORE &nbsp;&rarr;</a>
       </div>
+      <div class="story-photo">
+        <img src="../images/ig_51.jpg" alt="Lit floating daisy candle" />
+      </div>
     </div>
   </section>
 
-  <!-- Signature Pours (Subtle Interactive Add-to-Bag Section) -->
-  <section class="shop-band" id="bestsellers">
+  <!-- Customer Reviews Section (replaces Signature Pours) -->
+  <section class="reviews-band" id="reviews">
     <div class="container">
       <div class="ruled-heading">
-        <h2>Signature Pours</h2>
+        <h2>Customer Reviews</h2>
       </div>
-      <div class="prod-grid" id="prodGrid"></div>
+      <div class="reviews-grid">
+        <article class="rev-card">
+          <div class="rev-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;I just loved these candles. They don&rsquo;t just look pretty, they also smell so good &mdash; my whole room felt like a cozy caf&eacute;.&rdquo;</p>
+          <strong>Saliha Azam</strong>
+          <span>Iced Coffee Candle</span>
+        </article>
+        <article class="rev-card">
+          <div class="rev-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;The proof is in the review. Every detail, packaging touch, and fragrance arrived beyond expectations.&rdquo;</p>
+          <strong>Waqar Salon</strong>
+          <span>Event &amp; Display</span>
+        </article>
+        <article class="rev-card">
+          <div class="rev-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Who needs flowers? It&rsquo;s the era of scented candle bouquets. Just received this beautiful bouquet and I&rsquo;m absolutely obsessed.&rdquo;</p>
+          <strong>The ProMarketer</strong>
+          <span>Scented Candle Bouquet</span>
+        </article>
+        <article class="rev-card">
+          <div class="rev-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Such a memorable, thoughtful collaboration &mdash; the cutest little keepsake candles our guests actually wanted to keep.&rdquo;</p>
+          <strong>Anum Junaid</strong>
+          <span>Baby Announcement Favors</span>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- Workshops Mini Band -->
-  <section class="story-band" id="workshops" style="background:#FBF5EE;border-top:1px solid #E9DDD0;">
+  <!-- Workshops Band (Ticketwala removed as requested) -->
+  <section class="story-band" id="workshops" style="background:#F6ECE4;border-top:1px solid #E9DDD0;">
     <div class="container story-grid" style="grid-template-columns:1.05fr 0.95fr;">
       <div class="story-copy">
         <span class="hero-eyebrow" style="margin-bottom:8px;display:block;">KARACHI WORKSHOP</span>
         <h2>Tulip Candle Bouquet</h2>
         <p>Sunday, 07 February 2027 &middot; 4:00 PM &ndash; 6:00 PM<br/>Robustica Coffee, Bahadurabad, Karachi<br/>Rs. 3,750 Solo &middot; Rs. 6,500 Duo (includes drink + brownie)</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+        <div style="margin-top:8px;">
           <a href="https://wa.me/923072858569?text=Hi%20Erah%20Candle!%20I%20want%20to%20book%20a%20seat%20for%20the%207%20Feb%202027%20Tulip%20Workshop." target="_blank" rel="noopener" class="cta-btn">BOOK ON WHATSAPP &rarr;</a>
-          <a href="https://ticketwala.pk/event/tulip-candle-bouquet-workshop-8748" target="_blank" rel="noopener" class="text-link" style="align-self:center;">TICKETWALA</a>
         </div>
       </div>
       <div class="story-photo">
         <img src="../images/ig_17.jpg" alt="Tulip Candle Bouquet Workshop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Strip: Instagram, Facebook & TikTok -->
+  <section class="socials-band" id="socials">
+    <div class="container">
+      <div class="ruled-heading" style="margin-bottom:14px;">
+        <h2>Follow Our Journey</h2>
+      </div>
+      <p class="socials-sub">Behind-the-scenes pours, seasonal drops &amp; workshop moments across our channels.</p>
+      <div class="social-pills">
+        <a href="https://www.instagram.com/erahcandle/" target="_blank" rel="noopener" class="social-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.facebook.com/search/top?q=Erah%20Candle" target="_blank" rel="noopener" class="social-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="https://www.tiktok.com/@erahcandle" target="_blank" rel="noopener" class="social-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          <span>TikTok</span>
+        </a>
       </div>
     </div>
   </section>
@@ -207,7 +348,9 @@
     <div class="container footer-row">
       <span>&copy; 2024&ndash;2027 Erah Candle &middot; Karachi, Pakistan</span>
       <div class="footer-links">
-        <a href="https://www.instagram.com/erahcandle/" target="_blank" rel="noopener">@erahcandle</a>
+        <a href="https://www.instagram.com/erahcandle/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/search/top?q=Erah%20Candle" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@erahcandle" target="_blank" rel="noopener">TikTok</a>
         <a href="https://wa.me/923072858569" target="_blank" rel="noopener">+92 307 2858569</a>
         <a href="../#/policies">Delivery &amp; Policies</a>
       </div>
@@ -221,21 +364,17 @@
       <h3>Your Bag</h3>
       <button class="close-btn" id="closeCart">&times;</button>
     </div>
-    <div class="cart-list" id="cartList"></div>
-    <div class="cart-bottom" id="cartBottom"></div>
+    <div class="cart-list" id="cartList">
+      <p style="text-align:center;color:#7B6251;padding:48px 16px;">Your bag is empty.</p>
+    </div>
+    <div class="cart-bottom">
+      <a href="../#/shop" class="cta-btn" style="width:100%;justify-content:center;">BROWSE ALL CANDLES &rarr;</a>
+    </div>
   </aside>
 
   <div class="toast" id="toast"></div>
 
   <script>
-    const PRODUCTS = [
-      { id: 'iced-coffee', title: 'Iced Coffee Glass Candle', price: 1650, img: '../images/ig_22.jpg' },
-      { id: 'ribbed-pillar', title: 'Ribbed Pillar Candle Set', price: 2450, img: '../images/prod-ribbed-pillars.jpg' },
-      { id: 'mama-jar', title: 'MAMA Keepsake Jar', price: 1850, img: '../images/ig_21.jpg' },
-      { id: 'blush-box', title: 'Blush Rose & Bubble Box', price: 2150, img: '../images/ig_35.jpg' }
-    ];
-    let cart = [];
-    const money = n => 'Rs. ' + n.toLocaleString('en-PK');
     const toast = msg => {
       const el = document.getElementById('toast');
       el.textContent = msg;
@@ -243,64 +382,11 @@
       setTimeout(() => el.classList.remove('show'), 2200);
     };
 
-    document.getElementById('prodGrid').innerHTML = PRODUCTS.map(p => `
-      <article class="prod-card">
-        <div class="prod-img"><img src="${p.img}" alt="${p.title}" /></div>
-        <h3>${p.title}</h3>
-        <div class="prod-foot">
-          <span>${money(p.price)}</span>
-          <button type="button" data-add="${p.id}">Add to Bag</button>
-        </div>
-      </article>
-    `).join('');
-
-    function renderCart() {
-      document.getElementById('bagCount').textContent = cart.reduce((s, x) => s + x.qty, 0);
-      const list = document.getElementById('cartList');
-      const bottom = document.getElementById('cartBottom');
-      if (!cart.length) {
-        list.innerHTML = '<p style="text-align:center;color:#7B6251;padding:48px 16px;">Your bag is empty.</p>';
-        bottom.innerHTML = '';
-        return;
-      }
-      const total = cart.reduce((s, x) => s + x.price * x.qty, 0);
-      list.innerHTML = cart.map((c, i) => `
-        <div class="cart-row">
-          <img src="${c.img}" alt="${c.title}" />
-          <div>
-            <strong>${c.title}</strong>
-            <div style="font-size:0.82rem;color:#7B6251;">${c.qty} &times; ${money(c.price)}</div>
-            <button type="button" class="rm-btn" data-rm="${i}">Remove</button>
-          </div>
-        </div>
-      `).join('');
-      const wa = encodeURIComponent('Hi Erah Candle! Order:\n' + cart.map(c => `- ${c.qty}x ${c.title} (${money(c.price * c.qty)})`).join('\n') + `\nTotal: ${money(total)}`);
-      bottom.innerHTML = `
-        <div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px;"><span>Subtotal</span><span>${money(total)}</span></div>
-        <a href="https://wa.me/923072858569?text=${wa}" target="_blank" rel="noopener" class="cta-btn" style="width:100%;justify-content:center;">ORDER ON WHATSAPP &rarr;</a>
-      `;
-      list.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => {
-        cart.splice(Number(b.dataset.rm), 1);
-        renderCart();
-      }));
-    }
-
-    document.querySelectorAll('[data-add]').forEach(btn => btn.addEventListener('click', () => {
-      const p = PRODUCTS.find(x => x.id === btn.dataset.add);
-      const ex = cart.find(x => x.id === p.id);
-      if (ex) ex.qty++; else cart.push({ ...p, qty: 1 });
-      renderCart();
-      toast(`Added ${p.title}`);
-      document.getElementById('cartPanel').classList.add('open');
-      document.getElementById('cartOverlay').classList.add('open');
-    }));
-
     const closeCart = () => {
       document.getElementById('cartPanel').classList.remove('open');
       document.getElementById('cartOverlay').classList.remove('open');
     };
     document.getElementById('bagBtn').addEventListener('click', () => {
-      renderCart();
       document.getElementById('cartPanel').classList.add('open');
       document.getElementById('cartOverlay').classList.add('open');
     });
@@ -317,7 +403,14 @@
     });
     document.getElementById('closeNav').addEventListener('click', closeNav);
     document.getElementById('navOverlay').addEventListener('click', closeNav);
-    document.querySelectorAll('.sn-link').forEach(a => a.addEventListener('click', closeNav));
+    document.querySelectorAll('.sn-link, .sn-sub').forEach(a => a.addEventListener('click', closeNav));
+
+    // Mobile dropdown accordions
+    document.querySelectorAll('.sn-acc-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
 
     document.getElementById('nlForm').addEventListener('submit', e => {
       e.preventDefault();
@@ -325,7 +418,7 @@
       toast('Subscribed! Welcome to Erah Candle.');
     });
     document.getElementById('searchToggle').addEventListener('click', () => {
-      document.getElementById('bestsellers').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
     });
     document.getElementById('accountBtn').addEventListener('click', () => {
       toast('Customer accounts launch with WooCommerce!');
