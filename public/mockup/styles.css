@@ -96,7 +96,7 @@ button { font-family: inherit; cursor: pointer; }
   justify-self: center;
   line-height: 1;
 }
-.logo-candle-svg { width: 68px; height: 42px; margin-bottom: -4px; }
+.logo-candle-svg { width: 76px; height: 48px; margin-bottom: 0; display: block; }
 .logo-script {
   font-family: var(--font-script);
   font-size: 2.35rem;
@@ -463,8 +463,170 @@ button { font-family: inherit; cursor: pointer; }
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+/* Category Nav Bar + Dropdowns */
+.cat-nav {
+  background: #F7EFE6;
+  border-top: 1px solid #EDE1D4;
+}
+.cat-nav-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  min-height: 44px;
+}
+.cat-nav-item { position: relative; }
+.cat-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink);
+  padding: 11px 0;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+.cat-nav-link:hover { color: var(--accent); }
+.cat-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  background: #FCF8F3;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 14px 32px rgba(74, 51, 36, 0.12);
+  min-width: 220px;
+  padding: 10px 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all 0.2s ease;
+  z-index: 55;
+}
+.cat-nav-item.has-dropdown:hover .cat-dropdown,
+.cat-nav-item.has-dropdown:focus-within .cat-dropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+.cat-dropdown a {
+  display: block;
+  padding: 9px 18px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  transition: background 0.15s, color 0.15s;
+}
+.cat-dropdown a:hover {
+  background: #F4E8DC;
+  color: var(--ink);
+}
+.cat-dropdown a.dd-all {
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid #EAE0D5;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Mobile Drawer Scroll & Accordions */
+.sn-scroll { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
+.sn-acc { border-bottom: 1px solid #EFE4D8; }
+.sn-acc-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: var(--ink);
+  padding: 10px 0;
+}
+.sn-plus { font-size: 1.15rem; color: var(--accent); transition: transform 0.2s; }
+.sn-acc.open .sn-plus { transform: rotate(45deg); }
+.sn-acc-panel {
+  display: none;
+  flex-direction: column;
+  padding: 0 0 10px 14px;
+  gap: 6px;
+}
+.sn-acc.open .sn-acc-panel { display: flex; }
+.sn-sub { font-size: 0.9rem; color: var(--ink-muted); padding: 3px 0; }
+.sn-sub.sn-all { color: var(--accent); font-weight: 600; margin-top: 4px; }
+
+/* 5-Column Category Grid */
+.cat-grid-5 {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+/* Customer Reviews Band */
+.reviews-band {
+  background: #FAF3EC;
+  padding: 60px 0;
+  border-top: 1px solid #EDE1D4;
+}
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.rev-card {
+  background: #FFFFFF;
+  border: 1px solid #E9DDD0;
+  border-radius: 10px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rev-stars { color: #C28A38; font-size: 0.95rem; letter-spacing: 2px; }
+.rev-card p { font-size: 0.9rem; color: var(--ink-muted); line-height: 1.58; flex: 1; }
+.rev-card strong { font-size: 0.9rem; color: var(--ink); display: block; }
+.rev-card span { font-size: 0.74rem; color: var(--accent); font-weight: 500; }
+
+/* Social Strip (Instagram, Facebook, TikTok) */
+.socials-band {
+  background: var(--bg);
+  padding: 50px 0;
+  text-align: center;
+  border-top: 1px solid #EDE1D4;
+}
+.socials-sub { font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 22px; }
+.social-pills {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 22px;
+  border: 1.5px solid #CBB8A6;
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+  background: #fff;
+  transition: all 0.2s;
+}
+.social-pill:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FCF8F3;
+}
+
 /* Mobile */
 @media (max-width: 900px) {
+  .cat-nav { display: none; }
+  .cat-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .reviews-grid { grid-template-columns: 1fr; gap: 12px; }
   .nav-links { display: none; }
   .burger-btn { display: inline-flex; }
   .header-grid { position: relative; display: flex; justify-content: space-between; }
