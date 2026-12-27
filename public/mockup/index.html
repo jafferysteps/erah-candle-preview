@@ -30,7 +30,35 @@
 
       <nav class="nav-links" aria-label="Primary">
         <a href="#top" class="active">Home</a>
-        <a href="#categories">Shop</a>
+        <div class="shop-nav-wrap">
+          <a href="#categories" class="shop-trigger">
+            Shop
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="shop-mega-menu" role="menu">
+            <div class="mega-col">
+              <h4>Vessel Candles</h4>
+              <a href="../#/shop?cat=signature-jars">Glass Jar Candle</a>
+              <a href="../#/shop?cat=signature-jars">Ceramic Jar Candle</a>
+              <a href="#terracotta">Terracotta Candles</a>
+              <a href="../#/shop?cat=signature-jars" class="dd-all">Shop All Vessel Candles &rarr;</a>
+            </div>
+            <div class="mega-col">
+              <h4>Decor Candles</h4>
+              <a href="../#/shop?cat=sculptural">Floral Candle</a>
+              <a href="../#/shop?cat=favors">Kids Candle</a>
+              <a href="../#/shop?cat=sculptural">Pillar Candles</a>
+              <a href="../#/shop?cat=sculptural" class="dd-all">Shop All Decor Candles &rarr;</a>
+            </div>
+            <div class="mega-col mega-col-links">
+              <h4>More Collections</h4>
+              <a href="#workshops" class="mega-solo">Candle Bouquets</a>
+              <a href="../#/shop?cat=gift-boxes" class="mega-solo">Gift Sets</a>
+              <a href="../#/shop?cat=accessories" class="mega-solo">Homeware</a>
+              <a href="../#/shop" class="dd-all">Shop All Candles &rarr;</a>
+            </div>
+          </div>
+        </div>
         <a href="#story">Our Story</a>
         <a href="#workshops">Workshops</a>
       </nav>
@@ -61,49 +89,6 @@
         </button>
       </div>
     </div>
-
-    <!-- Category Navigation Bar with Dropdowns (from Excel sheet) -->
-    <nav class="cat-nav" aria-label="Product categories">
-      <div class="container cat-nav-inner">
-        <div class="cat-nav-item has-dropdown">
-          <a href="../#/shop?cat=signature-jars" class="cat-nav-link">
-            Vessel Candles
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="cat-dropdown">
-            <a href="../#/shop?cat=signature-jars">Glass Jar Candle</a>
-            <a href="../#/shop?cat=signature-jars">Ceramic Jar Candle</a>
-            <a href="#terracotta">Terracotta Candles</a>
-            <a href="../#/shop?cat=signature-jars" class="dd-all">Shop All Vessel Candles &rarr;</a>
-          </div>
-        </div>
-
-        <div class="cat-nav-item has-dropdown">
-          <a href="../#/shop?cat=sculptural" class="cat-nav-link">
-            Decor Candles
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="cat-dropdown">
-            <a href="../#/shop?cat=sculptural">Floral Candle</a>
-            <a href="../#/shop?cat=favors">Kids Candle</a>
-            <a href="../#/shop?cat=sculptural">Pillar Candles</a>
-            <a href="../#/shop?cat=sculptural" class="dd-all">Shop All Decor Candles &rarr;</a>
-          </div>
-        </div>
-
-        <div class="cat-nav-item">
-          <a href="#workshops" class="cat-nav-link">Candle Bouquets</a>
-        </div>
-
-        <div class="cat-nav-item">
-          <a href="../#/shop?cat=gift-boxes" class="cat-nav-link">Gift Sets</a>
-        </div>
-
-        <div class="cat-nav-item">
-          <a href="../#/shop?cat=accessories" class="cat-nav-link">Homeware</a>
-        </div>
-      </div>
-    </nav>
   </header>
 
   <!-- Mobile Side Nav Drawer (with Category Dropdown Accordions) -->
