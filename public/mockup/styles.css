@@ -525,6 +525,50 @@ button { font-family: inherit; cursor: pointer; }
   color: var(--accent);
   font-weight: 600;
 }
+/* Nested Hover Sub-Category Flyouts */
+.dd-item {
+  position: relative;
+}
+.dd-item .dd-parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.dd-item::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; right: -12px;
+  width: 14px;
+}
+.dd-sub {
+  position: absolute;
+  top: -8px;
+  left: calc(100% + 4px);
+  background: #FCF8F3;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(74, 51, 36, 0.14);
+  min-width: 210px;
+  padding: 8px 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-4px);
+  transition: all 0.16s ease;
+  z-index: 65;
+}
+.dd-item.has-sub:hover > .dd-sub,
+.dd-item.has-sub:focus-within > .dd-sub {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+.dd-item.has-sub:hover > .dd-parent {
+  background: #F4E8DC;
+  color: var(--accent);
+}
 
 /* Mobile Drawer Scroll & Accordions */
 .sn-scroll { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
